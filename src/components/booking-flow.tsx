@@ -106,7 +106,7 @@ function Flow({ today }: { today: string }) {
               })}
             </div>
             <label className="mt-3 flex flex-wrap items-center gap-3 text-muted">Later
-              <input type="date" className={cx(inputClass, "w-auto")} min={today} max={last} value={date} onChange={(e) => e.target.value >= today && e.target.value <= last && setDate(e.target.value)} />
+              <input type="date" className={cx(inputClass, "w-auto!")} min={today} max={last} value={date} onChange={(e) => e.target.value >= today && e.target.value <= last && setDate(e.target.value)} />
             </label>
           </section>
 

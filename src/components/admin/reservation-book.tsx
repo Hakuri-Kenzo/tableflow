@@ -34,7 +34,7 @@ export function ReservationBook({ rows, today }: { rows: Reservation[]; today: s
   return (
     <>
       <div className="mb-6 flex flex-wrap gap-3">
-        <select aria-label="Which bookings" className={`${inputClass} w-auto`} value={when} onChange={(e) => setWhen(e.target.value as "coming" | "past")}><option value="coming">Today and later</option><option value="past">Earlier</option></select>
+        <select aria-label="Which bookings" className={`${inputClass} w-auto!`} value={when} onChange={(e) => setWhen(e.target.value as "coming" | "past")}><option value="coming">Today and later</option><option value="past">Earlier</option></select>
         <input type="search" aria-label="Find a booking" placeholder="Name, code, email or phone" className={`${inputClass} max-w-xs flex-1`} value={query} onChange={(e) => setQuery(e.target.value)} />
         <ButtonLink href="/book/">New booking</ButtonLink>
       </div>
