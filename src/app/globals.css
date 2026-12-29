@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "./base.css";
+
+@theme {
+  --color-paper: #f1f5f8;
+  --color-surface: #ffffff;
+  --color-ink: #2b1124;
+  --color-muted: #6a5564;
+  --color-line: #d6dce3;
+  --color-line-strong: #98899a;
+  --color-wash: #e2eaf0;
+  --color-accent: #8c1d4f;
+  --color-accent-strong: #6c123b;
+  --color-on-accent: #ffffff;
+  --color-lemon: #f8d65b;
+  --color-lake: #a9c9d8;
+  --color-danger: #b42318;
+  --font-display: "Young Serif", Georgia, serif;
+  --font-body: "Albert Sans Variable", system-ui, sans-serif;
+  --radius-control: 999px;
+  --radius-panel: 1.4rem;
+}
+
+h1, h2, h3 { font-weight: 400; line-height: 1.08; letter-spacing: -0.015em; }
+
+/* Long text boxes keep a gentler corner than the round single-line fields. */
+textarea { border-radius: 1.2rem !important; }
+input:not([type="checkbox"]):not([type="radio"]), select { padding-inline: 1.1rem !important; }
