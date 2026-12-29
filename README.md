@@ -2,7 +2,7 @@
 
 A restaurant site and reservation system, shown through a fictional lakeside restaurant called Marisol. Guests choose their actual table on a floor plan, and staff run the room from the same plan.
 
-**Live demo:** LIVE_URL
+**Live demo:** https://tableflow-livid.vercel.app
 
 This is a portfolio project. The restaurant is fictional, bookings are not real, no emails are sent, and the photos are stock images from [Unsplash](https://unsplash.com/license).
 
